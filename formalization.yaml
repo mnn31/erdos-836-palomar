@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 836: r <= 2t for intersecting non-2-colourable hypergraphs"
+  description: >-
+    Erdős Problem 836 concerns intersecting r-uniform hypergraphs that are not 2-colourable and in
+    which any two edges share few vertices. Price showed that if any two edges share at most t
+    vertices then r <= 2t + 1, with equality for the Fano plane at t = 1. This formalization proves
+    that for t >= 2 the bound improves to r <= 2t, so t = 1 is the only case of equality. The proof
+    is Price's minimal blue class argument with an extra integrality step: equality would force
+    t + 1 to divide 2.
+  authors:
+    - "Manan Gupta"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Manan Gupta"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05C15"]
+
+sources:
+  - title: "r <= 2t for intersecting non-2-colourable hypergraphs with pairwise intersections at most t >= 2"
+    type: original-proof
+    relationship: other
+    note: >-
+      First presented in this formalization and in google-deepmind/formal-conjectures#8265. It
+      sharpens the bound r <= 2t + 1 of Price (and Xu), whose argument it follows.
+  - title: "Erdős Problem 836"
+    authors:
+      - "T. Bloom"
+    type: web discussion
+    location: "https://www.erdosproblems.com/836"
+    relationship: background
+    note: "Statement of the problem."
+  - title: "Problems and results on 3-chromatic hypergraphs and some related questions"
+    authors:
+      - "P. Erdős"
+      - "L. Lovász"
+    type: article
+    location: "Infinite and Finite Sets (Colloq. Keszthely, 1973), North-Holland (1975), 609-627"
+    relationship: background
+    note: "Background on the problem; the iterated Fano construction."
+
+related_formalizations:
+  - id: "https://github.com/mnn31/erdos-lean/blob/f21dab0a72b1c833d3dc4a2df41e6ef2c66dcece/ErdosLean/Erdos836.lean"
+    relationship: supersedes
+    note: "The same proof on Lean 4.33.1."
+
+status:
+  scope: >-
+    Formalized: the statement in Challenge.lean. Not claimed: Problem 836's main question, and
+    nothing about t = 1 beyond Price's bound.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus"]
+      framework: "Claude Code"
+      tool_setup: "Proofs and Lean formalization assisted with Claude (Anthropic): agents found the argument and wrote the Lean proof; agent referees checked it."
+      cost:
+        wall_time: "about a day of agent runs"
+        spend_usd: "subscription-based"
+        hardware: "API-only, plus a local machine for Lean builds"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: "Manan Gupta directed the work, checked the build and axioms, and is responsible for this submission."
+
+fidelity:
+  divergences: "None known. The definitions are copied verbatim from formal-conjectures."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "none"
+  notes: "Three agent referees checked the argument; the formal-conjectures statement was approved by a reviewer on PR #8265."
+
+alignment:
+  namespace: "Erdos836"
+  statements:
+    - source: "Erdős Problem 836, Price's bound sharpened for t >= 2"
+      lean: "Erdos836.erdos_836.variants.r_le_two_mul_of_inter_le"
+      module: "Challenge"
+      status: "proved"
+      note: "r <= 2t."
+
+acknowledgements: "Built on Mathlib. The definitions and statement follow the formal-conjectures project."
