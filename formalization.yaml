@@ -25,7 +25,7 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this formalization and in google-deepmind/formal-conjectures#8265. It
+      First presented in this formalization; the statements are also proposed to formal-conjectures in google-deepmind/formal-conjectures#8265. It
       sharpens the bound r <= 2t + 1 of Price (and Xu), whose argument it follows.
   - title: "Erdős Problem 836"
     authors:
@@ -77,7 +77,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "none"
-  notes: "Three agent referees checked the argument; the formal-conjectures statement was approved by a reviewer on PR #8265."
+  notes: "Separate AI agent referees (logic, sources, novelty) checked the mathematics before formalization. No human has reviewed this package; correctness of the Lean proof rests on the Lean kernel and Comparator."
 
 alignment:
   namespace: "Erdos836"
