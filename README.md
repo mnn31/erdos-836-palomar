@@ -7,8 +7,6 @@ intersecting family of `r`-element sets that is not 2-colourable and any two edg
 `Challenge.lean` has the statement, `Solution.lean` the proof. Definitions and statement follow
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
 
-Proofs and Lean formalization assisted with Claude (Anthropic).
-
 ```bash
 lake exe cache get
 lake build
