@@ -25,7 +25,7 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this formalization; the statements are also proposed to formal-conjectures in google-deepmind/formal-conjectures#8265. It
+      First presented by the author on 24 November 2026, together with a Lean proof, in google-deepmind/formal-conjectures#8265, which links the Lean file in mnn31/erdos-lean listed under related_formalizations. No earlier publication is known. This submission contains the same proof, ported from Lean 4.33.1 to the Lean module system. B. L. Koch later obtained the same theorem independently (Zenodo, 30 November 2026, doi:10.5281/zenodo.24667051). It
       sharpens the bound r <= 2t + 1 of Price (and Xu), whose argument it follows.
   - title: "Erdős Problem 836"
     authors:
@@ -46,7 +46,7 @@ sources:
 related_formalizations:
   - id: "https://github.com/mnn31/erdos-lean/blob/f21dab0a72b1c833d3dc4a2df41e6ef2c66dcece/ErdosLean/Erdos836.lean"
     relationship: supersedes
-    note: "The same proof on Lean 4.33.1."
+    note: "The author's earlier version of this proof (Lean 4.33.1), linked from formal-conjectures#8265 since 24 November 2026; ported here to the module system with the same argument."
 
 status:
   scope: >-
